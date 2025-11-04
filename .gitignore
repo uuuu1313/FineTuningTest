@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+for_git_commit.ipynb
+.ipynb_checkpoints/
+*.ipynb.meta
